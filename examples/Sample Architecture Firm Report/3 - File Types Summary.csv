@@ -1,0 +1,34 @@
+﻿File Type,What It Is,Number of Files,Total Size,Total Size (MB),% of Total Size,% of All Files,Folders Containing This Type,AEC Category,Manufacturing Category,Oldest File Date,Newest File Date
+.dwg,AutoCAD drawing,28,87.0 MB,87.00,0.9,20.6,5,2D CAD Drawings,2D CAD Drawings,2019-04-23,2026-06-15
+.dwt,AutoCAD drawing template,1,1.2 MB,1.22,0.0,0.7,1,2D CAD Drawings,2D CAD Drawings,2022-09-02,2022-09-02
+.rfa,Revit family,12,18.4 MB,18.44,0.2,8.8,2,BIM and 3D Models,3D CAD Models,2019-07-19,2025-05-19
+.rvt,Revit project,3,"1,020.9 MB",1020.92,10.1,2.2,2,BIM and 3D Models,3D CAD Models,2022-04-12,2025-09-20
+.3dm,Rhino model,1,64.3 MB,64.28,0.6,0.7,1,BIM and 3D Models,3D CAD Models,2024-10-29,2024-10-29
+.ifc,IFC open BIM model,1,111.1 MB,111.15,1.1,0.7,1,BIM and 3D Models,Neutral 3D Files,2025-01-27,2025-01-27
+.rte,Revit template,1,17.6 MB,17.59,0.2,0.7,1,BIM and 3D Models,Other,2019-02-19,2019-02-19
+.skp,SketchUp model,1,42.1 MB,42.09,0.4,0.7,1,BIM and 3D Models,3D CAD Models,2019-05-10,2019-05-10
+.nwd,Navisworks published model,1,157.3 MB,157.33,1.6,0.7,1,Coordination Models,Other,2023-01-19,2023-01-19
+.nwf,Navisworks file set,1,1.3 MB,1.26,0.0,0.7,1,Coordination Models,Other,2019-02-03,2019-02-03
+.smc,Solibri model checker project,1,337.7 MB,337.74,3.3,0.7,1,Coordination Models,Other,2024-02-16,2024-02-16
+.edb,ETABS model,1,59.8 MB,59.80,0.6,0.7,1,Structural Analysis and Detailing,Other,2026-02-10,2026-02-10
+.kss,"Steel detailing exchange (KISS: SDS/2, Tekla)",1,8.7 MB,8.71,0.1,0.7,1,Structural Analysis and Detailing,Other,2026-11-29,2026-11-29
+.rss,RAM Structural System model,1,39.0 MB,39.04,0.4,0.7,1,Structural Analysis and Detailing,Other,2024-03-24,2024-03-24
+.std,STAAD.Pro model,1,4.9 MB,4.93,0.0,0.7,1,Structural Analysis and Detailing,Other,2019-01-19,2019-01-19
+.dlx,DIALux lighting project,1,23.9 MB,23.89,0.2,0.7,1,MEP and Building Performance,Other,2026-04-01,2026-04-01
+.idf,EnergyPlus energy model,1,3.5 MB,3.53,0.0,0.7,1,MEP and Building Performance,Simulation,2023-03-24,2023-03-24
+.pdf,PDF document,58,1.1 GB,1124.04,11.1,42.6,12,"PDF and Scanned Drawings (30); Change and Project Records (16); Specs, Calcs and Reports (10); MEP and Building Performance (2)",Drawings (PDF) (44); Engineering Documents (10); Scanned Drawings (4),2019-01-15,2026-10-11
+.docx,Word document,4,3.8 MB,3.85,0.0,2.9,4,"Specs, Calcs and Reports (2); Change and Project Records (1); MEP and Building Performance (1)",Engineering Documents (3); Change Records (1),2019-08-20,2025-10-04
+.msg,Email message,1,614.6 KB,0.60,0.0,0.7,1,Change and Project Records,Other,2025-09-19,2025-09-19
+.xlsx,Excel workbook,3,2.6 MB,2.56,0.0,2.2,3,Change and Project Records (2); Schedules and Quantities (1),Spreadsheets,2019-12-09,2022-09-07
+.tif,TIFF image (often renders or scans),2,89.8 MB,89.76,0.9,1.5,2,"Photos, Renders and Scans (1); PDF and Scanned Drawings (1)",Images and Video (1); Scanned Drawings (1),2022-09-29,2023-08-10
+.ai,Vector artwork,1,4.5 MB,4.47,0.0,0.7,1,"Photos, Renders and Scans",Images and Video,2025-08-04,2025-08-04
+.jpg,JPEG image,1,3.8 MB,3.79,0.0,0.7,1,"Photos, Renders and Scans",Images and Video,2026-05-15,2026-05-15
+.png,Image,1,31.4 MB,31.39,0.3,0.7,1,"Photos, Renders and Scans",Images and Video,2020-01-08,2020-01-08
+.rcp,Autodesk ReCap point cloud,1,1.2 GB,1194.99,11.8,0.7,1,"Photos, Renders and Scans",Other,2025-03-18,2025-03-18
+.vrscene,V-Ray render scene/material,1,106.4 MB,106.44,1.1,0.7,1,"Photos, Renders and Scans",Images and Video,2019-11-10,2019-11-10
+(no extension),Files without an extension,1,1.3 MB,1.34,0.0,0.7,1,Other,Other,2019-10-16,2019-10-16
+.bak,Backup (usually an earlier DWG save),1,2.1 MB,2.08,0.0,0.7,1,Other,Other,2019-11-13,2019-11-13
+.ctb,AutoCAD plot style (support file),1,1.2 MB,1.22,0.0,0.7,1,Other,Other,2024-04-16,2024-04-16
+.indd,InDesign document,1,357.7 MB,357.68,3.5,0.7,1,Other,Other,2023-02-06,2023-02-06
+.pat,CAD linetype/hatch/font (support file),1,797.1 KB,0.78,0.0,0.7,1,Other,Other,2020-06-09,2020-06-09
+.zip,Archive,1,5.1 GB,5203.13,51.4,0.7,1,Other,Other,2019-07-06,2019-07-06

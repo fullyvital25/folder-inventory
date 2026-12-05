@@ -1,0 +1,115 @@
+﻿TRUELINKAGE AI, SAN FRANCISCO - SUMMARY
+========================================================================
+Scanned folder : /tmp/Sample Architecture Firm
+Scanned on     : 2026-12-05 13:16
+Time taken     : 0.0 seconds
+
+Number of files (total)       : 136
+Total size                    : 9.9 GB  (10,618,965,667 bytes)
+Total subfolders              : 29
+Number of BAK files           : 1  (earlier DWG saves)
+Different file types          : 33
+File dates (last modified)    : 2019-01-15 to 2026-11-29
+Best-fit taxonomy (auto-detected): AEC (architecture, structural, MEP, construction)
+  (AEC-specific files: 27   manufacturing-specific files: 0)
+
+FILES BY CATEGORY - AEC (ARCHITECTURE, STRUCTURAL, MEP, CONSTRUCTION)
+------------------------------------------------------------------------
+  2D CAD Drawings                                29 files        88.2 MB
+  BIM and 3D Models                              19 files         1.2 GB
+  Coordination Models                             3 files       496.3 MB
+  Structural Analysis and Detailing               4 files       112.5 MB
+  MEP and Building Performance                    5 files        37.4 MB
+  PDF and Scanned Drawings                       31 files       801.2 MB
+  Specs, Calcs and Reports                       12 files       186.0 MB
+  Change and Project Records                     20 files       156.7 MB
+  Schedules and Quantities                        1 file          1.1 MB
+  Photos, Renders and Scans                       6 files         1.4 GB
+  Other                                           6 files         5.4 GB
+
+FILES BY CATEGORY - MANUFACTURING (MECHANICAL, ELECTRONICS, CAM, SIMULATION)
+------------------------------------------------------------------------
+  2D CAD Drawings                                29 files        88.2 MB
+  3D CAD Models                                  17 files         1.1 GB
+  Neutral 3D Files                                1 file        111.1 MB
+  CAM and CNC                                     0 files        0 bytes
+  Electronics                                     0 files        0 bytes
+  Simulation                                      1 file          3.5 MB
+  Drawings (PDF)                                 44 files       779.5 MB
+  Scanned Drawings                                5 files       184.5 MB
+  Engineering Documents                          13 files       187.2 MB
+  Change Records                                  1 file        697.5 KB
+  Spreadsheets                                    3 files         2.6 MB
+  Images and Video                                5 files       211.9 MB
+  Other                                          17 files         7.2 GB
+
+TOP 25 FILE TYPES (by number of files)
+------------------------------------------------------------------------
+  .pdf                       58 files         1.1 GB   PDF document
+  .dwg                       28 files        87.0 MB   AutoCAD drawing
+  .rfa                       12 files        18.4 MB   Revit family
+  .docx                       4 files         3.8 MB   Word document
+  .rvt                        3 files     1,020.9 MB   Revit project
+  .xlsx                       3 files         2.6 MB   Excel workbook
+  .tif                        2 files        89.8 MB   TIFF image (often renders or scans)
+  (no extension)              1 file          1.3 MB   Files without an extension
+  .3dm                        1 file         64.3 MB   Rhino model
+  .ai                         1 file          4.5 MB   Vector artwork
+  .bak                        1 file          2.1 MB   Backup (usually an earlier DWG save)
+  .ctb                        1 file          1.2 MB   AutoCAD plot style (support file)
+  .dlx                        1 file         23.9 MB   DIALux lighting project
+  .dwt                        1 file          1.2 MB   AutoCAD drawing template
+  .edb                        1 file         59.8 MB   ETABS model
+  .idf                        1 file          3.5 MB   EnergyPlus energy model
+  .ifc                        1 file        111.1 MB   IFC open BIM model
+  .indd                       1 file        357.7 MB   InDesign document
+  .jpg                        1 file          3.8 MB   JPEG image
+  .kss                        1 file          8.7 MB   Steel detailing exchange (KISS: SDS/2, Tekla)
+  .msg                        1 file        614.6 KB   Email message
+  .nwd                        1 file        157.3 MB   Navisworks published model
+  .nwf                        1 file          1.3 MB   Navisworks file set
+  .pat                        1 file        797.1 KB   CAD linetype/hatch/font (support file)
+  .png                        1 file         31.4 MB   Image
+
+LARGEST FOLDERS DIRECTLY INSIDE THE SCANNED FOLDER
+------------------------------------------------------------------------
+        5.1 GB   51.4%           2 files   Archive
+        4.2 GB   42.9%         109 files   Projects
+      552.4 MB    5.5%          14 files   Admin
+       28.9 MB    0.3%          11 files   Library
+       0 bytes    0.0%           0 files   Empty Folder
+
+LARGEST INDIVIDUAL FILES
+------------------------------------------------------------------------
+        5.1 GB   Archive/2015 Projects.zip
+        1.2 GB   Projects/2019-014 Riverside Library/01 Survey/Point Cloud.rcp
+      382.5 MB   Projects/2021-003 Oak Street Housing/Models/Oak Street.rvt
+      377.8 MB   Projects/2019-014 Riverside Library/03 Design Development/Revit/Library Central.0001.rvt
+      357.7 MB   Admin/Marketing/Portfolio 2023.indd
+      337.7 MB   Projects/2021-003 Oak Street Housing/Coordination/Clash Check.smc
+      260.6 MB   Projects/2019-014 Riverside Library/03 Design Development/Revit/Library Central.rvt
+      157.3 MB   Projects/2021-003 Oak Street Housing/Models/Coordination.nwd
+      111.1 MB   Projects/2021-003 Oak Street Housing/Models/Oak Street.ifc
+      106.4 MB   Projects/2019-014 Riverside Library/05 Renderings/Scene.vrscene
+       65.8 MB   Projects/2019-014 Riverside Library/05 Renderings/Lobby.tif
+       64.3 MB   Projects/2021-003 Oak Street Housing/Models/Concept.3dm
+       59.8 MB   Projects/2021-003 Oak Street Housing/Structural/Tower.edb
+       54.8 MB   Projects/2019-014 Riverside Library/04 Construction Documents/CD Set Issued (3).pdf
+       49.8 MB   Projects/2019-014 Riverside Library/06 As-Builts/A-101 As-Built Scan (4).pdf
+
+NOTES
+------------------------------------------------------------------------
+* Folder totals include everything inside their subfolders.
+* CAD, BIM, structural, MEP, CAM, electronics and simulation files are
+  classified by file type, which is exact.
+* PDFs, Word, Excel, emails and TIFFs are sorted into RFIs, specs, schedules,
+  change records, scans etc. by their FILE AND FOLDER NAMES (e.g. 'RFI-012.pdf',
+  a 'Submittals' folder). File contents are never opened, so treat those
+  document categories as good estimates, not exact counts.
+* SDS/2 and Tekla keep models as folders of many files; their exchange files
+  (.kss, .db1) are counted, but a model may appear as several files.
+* Sizes are actual file sizes. Windows' 'Size on disk' can be slightly larger.
+* Everything was read successfully.
+
+Report folder: /tmp/Sample Architecture Firm/TrueLinkage AI, San Francisco Report - 2026-12-05 1316
+TrueLinkage AI, San Francisco v1.2.0

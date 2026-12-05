@@ -1,0 +1,108 @@
+﻿TRUELINKAGE AI, SAN FRANCISCO - SUMMARY
+========================================================================
+Scanned folder : /tmp/Sample Manufacturer
+Scanned on     : 2026-12-05 13:16
+Time taken     : 0.0 seconds
+
+Number of files (total)       : 40
+Total size                    : 888.8 MB  (932,013,102 bytes)
+Total subfolders              : 14
+Number of BAK files           : 0  (earlier DWG saves)
+Different file types          : 21
+File dates (last modified)    : 2019-05-29 to 2026-07-13
+Best-fit taxonomy (auto-detected): Manufacturing (mechanical, electronics, CAM, simulation)
+  (AEC-specific files: 0   manufacturing-specific files: 16)
+
+FILES BY CATEGORY - MANUFACTURING (MECHANICAL, ELECTRONICS, CAM, SIMULATION)
+------------------------------------------------------------------------
+  2D CAD Drawings                                 2 files         5.4 MB
+  3D CAD Models                                   5 files        36.8 MB
+  Neutral 3D Files                                3 files        27.2 MB
+  CAM and CNC                                     3 files        33.2 MB
+  Electronics                                     4 files         4.4 MB
+  Simulation                                      2 files       691.3 MB
+  Drawings (PDF)                                  1 file          1.4 MB
+  Scanned Drawings                                4 files        37.5 MB
+  Engineering Documents                           7 files        10.3 MB
+  Change Records                                  7 files        29.0 MB
+  Spreadsheets                                    1 file          1.2 MB
+  Images and Video                                1 file         11.2 MB
+  Other                                           0 files        0 bytes
+
+FILES BY CATEGORY - AEC (ARCHITECTURE, STRUCTURAL, MEP, CONSTRUCTION)
+------------------------------------------------------------------------
+  2D CAD Drawings                                 2 files         5.4 MB
+  BIM and 3D Models                               8 files        64.0 MB
+  Coordination Models                             0 files        0 bytes
+  Structural Analysis and Detailing               0 files        0 bytes
+  MEP and Building Performance                    0 files        0 bytes
+  PDF and Scanned Drawings                       11 files        66.8 MB
+  Specs, Calcs and Reports                        7 files        10.3 MB
+  Change and Project Records                      0 files        0 bytes
+  Schedules and Quantities                        2 files         2.3 MB
+  Photos, Renders and Scans                       1 file         11.2 MB
+  Other                                           9 files       728.9 MB
+
+TOP 25 FILE TYPES (by number of files)
+------------------------------------------------------------------------
+  .pdf                       16 files        56.5 MB   PDF document
+  .nc                         2 files         1.7 MB   NC / CNC program
+  .slddrw                     2 files         5.4 MB   SolidWorks drawing
+  .sldprt                     2 files        17.0 MB   SolidWorks part
+  .xlsx                       2 files         2.3 MB   Excel workbook
+  .docx                       1 file        738.9 KB   Word document
+  .drl                        1 file          1.1 MB   PCB drill file
+  .gtl                        1 file          1.2 MB   Gerber PCB layer
+  .ipt                        1 file          1.9 MB   Inventor part
+  .kicad_pcb                  1 file          1.4 MB   KiCad design
+  .kicad_sch                  1 file        768.3 KB   KiCad design
+  .mcam                       1 file         31.4 MB   Mastercam file
+  .odb                        1 file        486.2 MB   Abaqus model / results / journal
+  .png                        1 file         11.2 MB   Image
+  .prt                        1 file          2.1 MB   NX or Creo part
+  .sldasm                     1 file         15.7 MB   SolidWorks assembly
+  .step                       1 file          9.6 MB   STEP 3D model
+  .stl                        1 file         16.0 MB   STL mesh (3D printing)
+  .tif                        1 file         19.9 MB   TIFF image (often renders or scans)
+  .wbpj                       1 file        205.1 MB   Ansys Workbench project
+  .x_t                        1 file          1.6 MB   Parasolid 3D model
+
+LARGEST FOLDERS DIRECTLY INSIDE THE SCANNED FOLDER
+------------------------------------------------------------------------
+      851.3 MB   95.8%          36 files   Products
+       37.5 MB    4.2%           4 files   Legacy
+
+LARGEST INDIVIDUAL FILES
+------------------------------------------------------------------------
+      486.2 MB   Products/PX-200 Pump/Simulation/Seal.odb
+      205.1 MB   Products/PX-200 Pump/Simulation/Impeller Stress.wbpj
+       31.4 MB   Products/PX-200 Pump/CAM/Housing.mcam
+       19.9 MB   Legacy/Scanned Drawings/PX-100 Base 1998.tif
+       16.0 MB   Products/PX-200 Pump/CAD/Exports/Impeller.stl
+       15.7 MB   Products/PX-200 Pump/CAD/Assemblies/PX-200 Top.sldasm
+       11.2 MB   Products/PX-200 Pump/Product Render.png
+       10.3 MB   Products/PX-200 Pump/CAD/Parts/Housing.sldprt
+        9.6 MB   Products/PX-200 Pump/CAD/Exports/Housing.step
+        7.0 MB   Legacy/Scanned Drawings/PX-100 Housing 1998 (1).pdf
+        6.8 MB   Products/PX-200 Pump/Changes/Design Review Markups (5).pdf
+        6.7 MB   Products/PX-200 Pump/CAD/Parts/Impeller.sldprt
+        5.4 MB   Products/PX-200 Pump/Changes/Design Review Markups (3).pdf
+        5.3 MB   Legacy/Scanned Drawings/PX-100 Housing 1998 (3).pdf
+        5.3 MB   Products/PX-200 Pump/Changes/Design Review Markups (1).pdf
+
+NOTES
+------------------------------------------------------------------------
+* Folder totals include everything inside their subfolders.
+* CAD, BIM, structural, MEP, CAM, electronics and simulation files are
+  classified by file type, which is exact.
+* PDFs, Word, Excel, emails and TIFFs are sorted into RFIs, specs, schedules,
+  change records, scans etc. by their FILE AND FOLDER NAMES (e.g. 'RFI-012.pdf',
+  a 'Submittals' folder). File contents are never opened, so treat those
+  document categories as good estimates, not exact counts.
+* SDS/2 and Tekla keep models as folders of many files; their exchange files
+  (.kss, .db1) are counted, but a model may appear as several files.
+* Sizes are actual file sizes. Windows' 'Size on disk' can be slightly larger.
+* Everything was read successfully.
+
+Report folder: /tmp/Sample Manufacturer/TrueLinkage AI, San Francisco Report - 2026-12-05 1316
+TrueLinkage AI, San Francisco v1.2.0

@@ -1,0 +1,29 @@
+﻿Taxonomy,Category,What's Included,Number of Files,Total Size,Total Size (MB),% of All Files,% of Total Size
+Manufacturing (best fit),2D CAD Drawings,"DWG, DXF, native drawing files (SolidWorks, Inventor, NX, Creo, CATIA)",2,5.4 MB,5.44,5.0,0.6
+Manufacturing (best fit),3D CAD Models,"SolidWorks, Inventor, NX, Creo, CATIA, Fusion, Solid Edge, Onshape",5,36.8 MB,36.78,12.5,4.1
+Manufacturing (best fit),Neutral 3D Files,"STEP, IGES, Parasolid, STL",3,27.2 MB,27.18,7.5,3.1
+Manufacturing (best fit),CAM and CNC,"G-code, NC programs, CAM files",3,33.2 MB,33.19,7.5,3.7
+Manufacturing (best fit),Electronics,"Altium, KiCad, Eagle, Gerber",4,4.4 MB,4.38,10.0,0.5
+Manufacturing (best fit),Simulation,"Ansys, Abaqus",2,691.3 MB,691.32,5.0,77.8
+Manufacturing (best fit),Drawings (PDF),Drawing sheets exported to PDF,1,1.4 MB,1.36,2.5,0.2
+Manufacturing (best fit),Scanned Drawings,Scans of paper drawings,4,37.5 MB,37.51,10.0,4.2
+Manufacturing (best fit),Engineering Documents,"Specifications, calculations, test and inspection reports, work instructions (PDF, Word)",7,10.3 MB,10.34,17.5,1.2
+Manufacturing (best fit),Change Records,"ECOs, ECNs, design review markups, meeting minutes",7,29.0 MB,29.03,17.5,3.3
+Manufacturing (best fit),Spreadsheets,"BOMs, data exports",1,1.2 MB,1.16,2.5,0.1
+Manufacturing (best fit),Images and Video,"Renders, photos, video",1,11.2 MB,11.16,2.5,1.3
+Manufacturing (best fit),Other,Anything not listed above,0,0 bytes,0.00,0.0,0.0
+Manufacturing (best fit),Number of BAK files,Earlier DWG saves (.bak) - also counted under Other,0,0 bytes,0.00,0.0,0.0
+Manufacturing (best fit),Number of files (total),Every file found,40,888.8 MB,888.84,100.0,100.0
+AEC,2D CAD Drawings,"DWG, DXF, DGN",2,5.4 MB,5.44,5.0,0.6
+AEC,BIM and 3D Models,"Revit, ArchiCAD, Vectorworks, IFC, SketchUp, Rhino",8,64.0 MB,63.96,20.0,7.2
+AEC,Coordination Models,"Navisworks (NWD, NWC, NWF), Solibri",0,0 bytes,0.00,0.0,0.0
+AEC,Structural Analysis and Detailing,"ETABS, SAP2000, STAAD, RISA, RAM, Tekla, SDS/2",0,0 bytes,0.00,0.0,0.0
+AEC,MEP and Building Performance,"HVAC, electrical, lighting, energy, fire protection, fire alarm, lifts",0,0 bytes,0.00,0.0,0.0
+AEC,PDF and Scanned Drawings,"Drawing sets, scans of paper drawings, as-builts",11,66.8 MB,66.77,27.5,7.5
+AEC,"Specs, Calcs and Reports","Specifications, design calculations, code and inspection reports",7,10.3 MB,10.34,17.5,1.2
+AEC,Change and Project Records,"RFIs, submittals, shop drawings, change orders, project emails with attachments",0,0 bytes,0.00,0.0,0.0
+AEC,Schedules and Quantities,"Door, window, finish and equipment schedules; BOQ and quantity takeoffs",2,2.3 MB,2.29,5.0,0.3
+AEC,"Photos, Renders and Scans","Renders, site photos, video, laser scans and point clouds",1,11.2 MB,11.16,2.5,1.3
+AEC,Other,Anything not listed above,9,728.9 MB,728.88,22.5,82.0
+AEC,Number of BAK files,Earlier DWG saves (.bak) - also counted under Other,0,0 bytes,0.00,0.0,0.0
+AEC,Number of files (total),Every file found,40,888.8 MB,888.84,100.0,100.0

@@ -1,0 +1,16 @@
+﻿Level,Folder (tree view),Total Files,.slddrw,.sldprt,.ipt,.prt,.sldasm,.step,.stl,.x_t,.nc,.mcam,.drl,.gtl,.kicad_pcb,.kicad_sch,.odb,.wbpj,.pdf,.docx,.xlsx,.png,.tif,All Other Types,Folder Path
+0,Sample Manufacturer,40,2,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,16,1,2,1,1,0,(scanned folder)
+1,├── Legacy,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,Legacy
+2,│   └── Scanned Drawings,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,1,0,Legacy/Scanned Drawings
+1,└── Products,36,2,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,13,1,2,1,0,0,Products
+2,    └── PX-200 Pump,36,2,2,1,1,1,1,1,1,2,1,1,1,1,1,1,1,13,1,2,1,0,0,Products/PX-200 Pump
+3,        ├── CAD,11,2,2,1,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Products/PX-200 Pump/CAD
+4,        │   ├── Assemblies,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Products/PX-200 Pump/CAD/Assemblies
+4,        │   ├── Drawings,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Products/PX-200 Pump/CAD/Drawings
+4,        │   ├── Exports,3,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Products/PX-200 Pump/CAD/Exports
+4,        │   └── Parts,4,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Products/PX-200 Pump/CAD/Parts
+3,        ├── CAM,3,0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0,Products/PX-200 Pump/CAM
+3,        ├── Changes,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,1,0,0,0,Products/PX-200 Pump/Changes
+3,        ├── Electronics,4,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,Products/PX-200 Pump/Electronics
+3,        ├── Quality,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,1,0,0,0,0,Products/PX-200 Pump/Quality
+3,        └── Simulation,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,Products/PX-200 Pump/Simulation

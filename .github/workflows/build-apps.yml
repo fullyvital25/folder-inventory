@@ -1,0 +1,42 @@
+# Builds stand-alone apps so end users don't need Python installed.
+# Run it: GitHub -> Actions -> "Build double-click apps" -> Run workflow
+# (or push a tag like v1.0.0). Download the results from the run's "Artifacts".
+name: Build double-click apps
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover tests
+      - name: Build single-file app (named after BRAND_NAME in the script)
+        shell: bash
+        run: |
+          python -m pip install pyinstaller
+          APP="$(python -c 'import folder_inventory as f; print(f.APP_NAME)')"
+          python -m PyInstaller --onefile --console --name "$APP" folder_inventory.py
+          # Same app under a "Hide Names" name: it hides folder/file names automatically.
+          if [ -f "dist/$APP.exe" ]; then
+            cp "dist/$APP.exe" "dist/$APP - Hide Names.exe"
+          else
+            cp -p "dist/$APP" "dist/$APP - Hide Names"
+          fi
+      - name: Add user instructions
+        shell: bash
+        run: cp "HOW TO USE.txt" dist/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TrueLinkageAI-${{ runner.os }}
+          path: dist/*

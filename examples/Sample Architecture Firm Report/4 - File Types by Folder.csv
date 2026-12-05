@@ -1,0 +1,31 @@
+﻿Level,Folder (tree view),Total Files,.dwg,.dwt,.rfa,.rvt,.3dm,.ifc,.rte,.skp,.nwd,.nwf,.smc,.edb,.kss,.rss,.std,.dlx,.idf,.pdf,.docx,.msg,.xlsx,.tif,.ai,.jpg,.png,.rcp,.vrscene,(no extension),.bak,.ctb,.indd,.pat,.zip,All Other Types,Folder Path
+0,Sample Architecture Firm,136,28,1,12,3,1,1,1,1,1,1,1,1,1,1,1,1,1,58,4,1,3,2,1,1,1,1,1,1,1,1,1,1,1,0,(scanned folder)
+1,├── Admin,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Admin
+2,│   ├── Contracts,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Admin/Contracts
+2,│   └── Marketing,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Admin/Marketing
+1,├── Archive,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,Archive
+1,├── Empty Folder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Empty Folder
+1,├── Library,11,0,1,7,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Library
+2,│   ├── CAD Standards,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,Library/CAD Standards
+2,│   └── Revit Families,8,0,0,7,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Library/Revit Families
+1,└── Projects,109,28,0,5,3,1,1,0,1,1,1,1,1,1,1,1,1,1,47,3,1,3,2,0,1,1,1,1,0,1,0,0,0,0,0,Projects
+2,    ├── 2019-014 Riverside Library,51,22,0,5,2,0,0,0,1,0,0,0,0,0,0,0,0,0,14,0,0,0,2,0,1,1,1,1,0,1,0,0,0,0,0,Projects/2019-014 Riverside Library
+3,    │   ├── 01 Survey,5,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/01 Survey
+3,    │   ├── 02 Schematic Design,8,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/02 Schematic Design
+3,    │   ├── 03 Design Development,14,7,0,5,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/03 Design Development
+4,    │   │   ├── Revit,7,0,0,5,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/03 Design Development/Revit
+4,    │   │   └── Xrefs,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/03 Design Development/Xrefs
+3,    │   ├── 04 Construction Documents,16,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,Projects/2019-014 Riverside Library/04 Construction Documents
+3,    │   ├── 05 Renderings,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/05 Renderings
+3,    │   └── 06 As-Builts,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2019-014 Riverside Library/06 As-Builts
+2,    └── 2021-003 Oak Street Housing,58,6,0,0,1,1,1,0,0,1,1,1,1,1,1,1,1,1,33,3,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing
+3,        ├── Construction Admin,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Construction Admin
+4,        │   ├── RFIs,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Construction Admin/RFIs
+4,        │   └── Submittals,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Construction Admin/Submittals
+3,        ├── Coordination,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Coordination
+3,        ├── Correspondence,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Correspondence
+3,        ├── Drawings,11,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Drawings
+3,        ├── MEP,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/MEP
+3,        ├── Models,4,0,0,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Models
+3,        ├── Specifications,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Specifications
+3,        └── Structural,10,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Projects/2021-003 Oak Street Housing/Structural
