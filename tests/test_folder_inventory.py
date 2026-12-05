@@ -432,5 +432,23 @@ class FolderPickerTests(unittest.TestCase):
         self.assertFalse(fi.folder_has_content(self.tool, fi.own_file_names()))
 
 
+
+class EndUserGuideTests(unittest.TestCase):
+    GUIDES = ("HOW TO USE.txt", "START HERE - Windows.txt", "START HERE - Mac.txt")
+
+    def test_guides_are_short_and_skipped_by_scans(self):
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for name in self.GUIDES:
+            with open(os.path.join(here, name), encoding="utf-8") as fh:
+                lines = fh.read().splitlines()
+            self.assertLessEqual(len(lines), 25, f"{name} is too long for non-technical users")
+            self.assertTrue(all(len(line) <= 80 for line in lines), name)
+            self.assertIn(name, fi.TOOL_FILE_NAMES)
+        with open(os.path.join(here, "START HERE - Windows.txt"), encoding="utf-8") as fh:
+            windows = fh.read()
+        for word in (".py", ".bat", "Python", "Mac"):  # only what the Windows download contains
+            self.assertNotIn(word, windows)
+
+
 if __name__ == "__main__":
     unittest.main()

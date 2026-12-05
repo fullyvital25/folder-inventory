@@ -22,6 +22,9 @@ Anything that requires a terminal, flags, or reading an error trace is a failure
    record in `Problems.csv` and keep going.
 5. **Plain-English output.** Column headers, console messages and `Summary.txt` must be
    understandable by someone who has never opened a terminal.
+   End-user guides (`HOW TO USE.txt`, `START HERE - Windows.txt`, `START HERE - Mac.txt`) must fit
+   on one screen (a test caps them at 25 lines): numbered steps, no jargon, no file lists, only
+   what that download contains. Detail for the operator goes in README.md.
 6. Keep tests green: `python3 -m unittest discover tests`. Add a test for every behaviour change.
 
 ## Layout
@@ -31,7 +34,8 @@ Run Folder Inventory - Windows.bat   double-click launcher (also accepts a dragg
 Run Folder Inventory - Mac.command   double-click launcher (must stay chmod +x, LF endings)
 Run Folder Inventory - Hide Names - Windows.bat / - Mac.command   same, plus --hide-names
 .gitattributes                       pins CRLF for .bat and LF for .command
-HOW TO USE.txt                       end-user instructions, ships with the tool
+HOW TO USE.txt                       one-screen guide for the Python kit (.bat/.command)
+START HERE - Windows.txt / - Mac.txt one-screen guide shipped with the packaged apps
 tests/test_folder_inventory.py       unittest suite
 tests/make_sample_tree.py            builds a fake architecture firm (sparse files) for demos
 examples/                            real reports from the two sample trees (AEC firm, manufacturer)

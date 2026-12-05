@@ -1,0 +1,17 @@
+TRUELINKAGE AI - FOLDER CHECK
+=============================
+
+1. Put this program (TrueLinkageAI) in the folder you want to check,
+   for example your projects folder.
+
+2. Double-click it.
+   If your Mac says it can't be opened: open System Settings,
+   click "Privacy & Security", scroll down, click "Open Anyway".
+
+3. Wait until the window says "Done".
+   A folder opens with a zip file highlighted.
+
+4. Send that zip file to the person who asked you to do this. That's all.
+
+Your files are safe. This only looks at file names, sizes and dates.
+It never opens, changes, moves or deletes anything.

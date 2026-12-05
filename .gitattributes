@@ -1,2 +1,4 @@
 *.bat text eol=crlf
 *.command text eol=lf
+HOW[[:space:]]TO[[:space:]]USE.txt text eol=crlf
+START[[:space:]]HERE*.txt text eol=crlf

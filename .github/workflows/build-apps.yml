@@ -33,9 +33,23 @@ jobs:
           else
             cp -p "dist/$APP" "dist/$APP - Hide Names"
           fi
-      - name: Add user instructions
+      - name: Add the short instructions for this computer
         shell: bash
-        run: cp "HOW TO USE.txt" dist/
+        run: |
+          if [ "$RUNNER_OS" = "Windows" ]; then
+            cp "START HERE - Windows.txt" dist/
+          else
+            cp "START HERE - Mac.txt" dist/
+          fi
+      - name: Pack the Mac app in a zip that keeps it double-clickable
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          APP="$(python -c 'import folder_inventory as f; print(f.APP_NAME)')"
+          mkdir "$APP"
+          mv dist/* "$APP"/
+          chmod +x "$APP/$APP" "$APP/$APP - Hide Names"
+          ditto -c -k --keepParent "$APP" "dist/$APP for Mac.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: TrueLinkageAI-${{ runner.os }}

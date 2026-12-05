@@ -79,6 +79,8 @@ TOOL_FILE_NAMES = {
     "Run Folder Inventory - Hide Names - Windows.bat",
     "Run Folder Inventory - Hide Names - Mac.command",
     "HOW TO USE.txt",
+    "START HERE - Windows.txt",
+    "START HERE - Mac.txt",
     APP_NAME + ".exe",
     APP_NAME,
     APP_NAME + " - Hide Names.exe",

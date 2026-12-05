@@ -1,110 +1,20 @@
-TRUELINKAGE AI - FOLDER INVENTORY - HOW TO USE
+TRUELINKAGE AI - FOLDER CHECK
 =============================
 
-What it does
-------------
-It looks through a folder and every folder inside it, and makes a report of:
-  - how big every folder is (including everything inside it)
-  - how many files there are
-  - how many of each file type there are (.dwg, .rvt, .sldprt, .pdf, .jpg and so on)
-  - how many files fall in each category: CAD drawings, BIM/3D models, structural,
-    MEP, specs, RFIs and change records, schedules, CAM, electronics, simulation ...
-  - the date range of the files
+1. Put all of these files in the folder you want to check,
+   for example your projects folder.
 
-It is READ-ONLY. It never opens, moves, changes or deletes any of your files.
-It only looks at file names, sizes and dates.
+2. Double-click the one for your computer:
+     Windows:  Run Folder Inventory - Windows
+     Mac:      Run Folder Inventory - Mac
+   Mac, if it says it can't be opened: open System Settings, click
+   "Privacy & Security", scroll down, click "Open Anyway".
+   If it asks for Python, follow the steps on the screen once.
 
+3. Wait until the window says "Done".
+   A folder opens with a zip file highlighted.
 
-What you need
--------------
-These files, kept together in the same folder:
-  - folder_inventory.py
-  - Run Folder Inventory - Windows.bat   (for Windows)
-  - Run Folder Inventory - Mac.command   (for Mac)
-  - HOW TO USE.txt                       (this file)
-You may also have "... - Hide Names - ..." versions of the launchers. They work the
-same way but hide folder and file names (see "Hide names" below).
+4. Send that zip file to the person who asked you to do this. That's all.
 
-If you double-click the tool while it sits in a folder on its own (nothing else in
-the folder), a window asks "Choose a folder to scan". Pick a folder and click
-Choose / Select Folder. Click Cancel to stop without scanning anything.
-
-
-WINDOWS
--------
-Option A - scan one folder:
-  1. Copy the files above into the folder you want to scan.
-  2. Double-click "Run Folder Inventory - Windows.bat".
-  3. A black window shows progress. When it says "Done", the folder holding the
-     report opens.
-  4. Press any key to close the black window.
-
-Option B - keep the tool in one place and scan any folder:
-  1. Open the folder that holds the tool in one File Explorer window.
-  2. Drag the folder you want to scan and drop it onto
-     "Run Folder Inventory - Windows.bat".
-
-If Windows shows "Windows protected your PC": click "More info", then "Run anyway".
-
-If it says Python is needed: follow the steps it shows on screen (one-time,
-about 3 minutes), then double-click the launcher again.
-
-
-MAC
----
-  1. Copy the files above into the folder you want to scan.
-  2. Double-click "Run Folder Inventory - Mac.command".
-     - The first time, macOS may say it "cannot be opened because it is from an
-       unidentified developer". If so: right-click (or Control-click) the file,
-       choose "Open", then click "Open" in the box that appears.
-     - If macOS asks "Terminal would like to access files in ..." click "Allow" / "OK".
-  3. A Terminal window shows progress. When it says "Done", the folder holding the
-     report opens.
-  4. Press any key to close the Terminal window.
-
-If it says Python is needed: follow the steps it shows on screen (one-time),
-then double-click the launcher again.
-
-
-Your report
------------
-A new folder named "TrueLinkage AI, San Francisco Report - <date time>" is created inside the
-scanned folder, plus a zip file with the same name next to it. (If that folder is
-read-only, both go on your Desktop instead.)
-
-To send the report to someone, send the .zip file. It holds everything below.
-
-  1 - Folder Sizes.csv          Every folder as a tree, with its total size, number of
-                                files, files per category and number of BAK files.
-                                Opens in Excel, Numbers or Google Sheets.
-  2 - Category Summary.csv      Start here. Totals per category, in two versions:
-                                architecture/engineering/construction and manufacturing.
-  3 - File Types Summary.csv    One row per file type (.dwg, .pdf ...) for the whole scan.
-  4 - File Types by Folder.csv  The folder tree again, with one column per file type.
-  Summary.txt                   The headline numbers in plain English.
-  Problems.csv                  Only appears if some files or folders could not be read.
-
-
-Hide names
-----------
-Use the "Hide Names" launcher (or an app called "... Hide Names ...") when the report
-goes to someone outside your office. Every folder and file name is replaced with an ID:
-  - the scanned folder becomes "Scanned Folder"
-  - folders become "Folder 1", "Folder 1.2", "Folder 1.2.3" (by position in the tree)
-  - listed files become "Folder 1.2/File 7.dwg" (the file type stays visible)
-Counts, sizes, dates and file types are still real. Running it again on the same
-folders gives the same IDs.
-
-The report folder also gets a file called "PRIVATE - Name Key.csv" that turns the IDs
-back into real names. It is NOT put in the zip. Keep it for yourself; do not send it.
-
-Good to know
-------------
-- Folder totals include everything inside their subfolders.
-- CAD, BIM, structural, MEP, CAM and similar files are counted exactly by file type.
-  PDFs, Word, Excel and emails are sorted into RFIs, specs, schedules, change records
-  and so on by their file and folder names, so those counts are good estimates.
-- In the tree view, "├──" and "└──" show which folder sits inside which.
-- Big drives can take a while (roughly a few minutes per million files; network
-  drives are slower). You can close the window at any time to stop.
-- You can run it again whenever you like; old reports are ignored by new scans.
+Your files are safe. This only looks at file names, sizes and dates.
+It never opens, changes, moves or deletes anything.
