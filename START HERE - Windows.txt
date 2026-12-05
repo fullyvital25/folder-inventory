@@ -11,7 +11,10 @@ TRUELINKAGE AI - FOLDER CHECK
 3. Wait until the window says "Done".
    A folder opens with a zip file highlighted.
 
-4. Send that zip file to the person who asked you to do this. That's all.
+4. Unzip the file to see details of folders and file types.
+
+5. Once satisfied, send that zip file to the person who asked you to do this.
+   That's all.
 
 Your files are safe. This only looks at file names, sizes and dates.
 It never opens, changes, moves or deletes anything.
