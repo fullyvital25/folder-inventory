@@ -433,6 +433,14 @@ class FolderPickerTests(unittest.TestCase):
 
 
 
+class AppNameTests(unittest.TestCase):
+    def test_app_name_keeps_hyphens_and_old_names_are_skipped(self):
+        self.assertEqual(fi.APP_NAME, "CAD-Records-Inventory")
+        for name in ("CAD-Records-Inventory.exe", "CAD-Records-Inventory - Hide Names",
+                     "TrueLinkageAI.exe", "TrueLinkageAI - Hide Names"):
+            self.assertIn(name, fi.TOOL_FILE_NAMES)
+
+
 class EndUserGuideTests(unittest.TestCase):
     GUIDES = ("HOW TO USE.txt", "START HERE - Windows.txt", "START HERE - Mac.txt")
 

@@ -23,8 +23,8 @@ Either the kit:
 `folder_inventory.py`, `Run Folder Inventory - Windows.bat`, `Run Folder Inventory - Mac.command`, `HOW TO USE.txt`
 (add the `Run Folder Inventory - Hide Names - …` launchers for a copy that hides folder and file names)
 
-…or (no Python needed) the single `TrueLinkageAI.exe` (Windows; a Mac binary too) built by the GitHub Actions
-workflow in `.github/workflows/build-apps.yml`. It also builds `TrueLinkageAI - Hide Names.exe`,
+…or (no Python needed) the single `CAD-Records-Inventory.exe` (Windows; a Mac binary too) built by the GitHub Actions
+workflow in `.github/workflows/build-apps.yml`. It also builds `CAD-Records-Inventory - Hide Names.exe`,
 which hides names with no flags or settings.
 
 Every run writes the report folder plus a `.zip` of it to send back. Set `SEND_TO` and
@@ -34,7 +34,7 @@ Every run writes the report folder plus a `.zip` of it to send back. Set `SEND_T
 See `examples/` for real reports generated from the two sample trees.
 
 ## What the client gets back to you
-Each run creates `TrueLinkage AI, San Francisco Report - <date time>` inside the scanned folder
+Each run creates `CAD-Records-Inventory Report - <date time>` inside the scanned folder
 (Desktop if that folder is read-only) and a `.zip` of it next to it. The client sends you the zip.
 
 | File | What's in it |
@@ -59,7 +59,7 @@ Good to know:
 - On Windows, dragging a folder onto the `.bat` launcher scans that folder.
 
 ## Hiding names (for clients who don't want to share project names)
-Give the client the "Hide Names" app (`TrueLinkageAI - Hide Names.exe`) or the
+Give the client the "Hide Names" app (`CAD-Records-Inventory - Hide Names.exe`) or the
 `Run Folder Inventory - Hide Names - …` launcher. Every folder and file name in the report becomes
 an ID: the scanned folder is "Scanned Folder", folders are "Folder 1", "Folder 1.2", and listed
 files are "Folder 1.2/File 7.dwg" (file type kept). Counts, sizes, dates and types stay real, and
@@ -70,5 +70,5 @@ It is never put in the zip, and the window tells them not to send it.
 
 ## Mac notes
 The Mac app only runs on Apple-chip Macs (M1 or newer) and is not signed, so the first launch
-needs System Settings → Privacy & Security → "Open Anyway". Unzip `TrueLinkageAI for Mac.zip`
+needs System Settings → Privacy & Security → "Open Anyway". Unzip `CAD-Records-Inventory for Mac.zip`
 before handing it over (or hand over that zip). For Intel Macs use the Python kit.

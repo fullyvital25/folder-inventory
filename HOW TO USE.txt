@@ -1,5 +1,5 @@
-TRUELINKAGE AI - FOLDER CHECK
-=============================
+CAD-RECORDS-INVENTORY - FOLDER CHECK
+====================================
 
 1. Put all of these files in the folder you want to check,
    for example your projects folder.

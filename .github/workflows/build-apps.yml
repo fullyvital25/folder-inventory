@@ -52,5 +52,5 @@ jobs:
           ditto -c -k --keepParent "$APP" "dist/$APP for Mac.zip"
       - uses: actions/upload-artifact@v4
         with:
-          name: TrueLinkageAI-${{ runner.os }}
+          name: CAD-Records-Inventory-${{ runner.os }}
           path: dist/*

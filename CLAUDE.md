@@ -46,8 +46,8 @@ Launchers pass a folder only when one was dragged onto them (so the folder picke
 and put their own file name in `FOLDER_INVENTORY_LAUNCHER` (for the "Hide Names" trigger).
 
 ## Settings (top of folder_inventory.py)
-- `BRAND_NAME` ("TrueLinkage AI, San Francisco") — console banner, Summary.txt title, report folder name
-  (`REPORT_PREFIX = "<BRAND_NAME> Report"`) and packaged app name (`APP_NAME`: text before the first comma, spaces removed → `TrueLinkageAI`;
+- `BRAND_NAME` ("CAD-Records-Inventory") — console banner, Summary.txt title, report folder name
+  (`REPORT_PREFIX = "<BRAND_NAME> Report"`) and packaged app name (`APP_NAME`: text before the first comma, keeping letters, digits and hyphens → `CAD-Records-Inventory`;
   the workflow reads it).
 - `HIDE_NAMES_DEFAULT` — False. Hide mode is on if this is True, or `--hide-names`, or the
   launcher / packaged app file name matches `hide[ _-]*names` (any case): `launched_as_hide_names()`.
@@ -161,7 +161,7 @@ python3 folder_inventory.py [FOLDER] [--out DIR] [--profile auto|aec|mfg] [--max
 - Standalone apps: push a tag `v*` (or run the workflow manually) → GitHub Actions builds
   `<APP_NAME>.exe` and a Mac binary with PyInstaller, plus `<APP_NAME> - Hide Names` copies;
   download from the run's Artifacts.
-  Local Windows build: `py -m pip install pyinstaller && py -m PyInstaller --onefile --name TrueLinkageAI folder_inventory.py` (name = `APP_NAME`).
+  Local Windows build: `py -m pip install pyinstaller && py -m PyInstaller --onefile --name CAD-Records-Inventory folder_inventory.py` (name = `APP_NAME`).
 
 ## Roadmap (pick up from here)
 1. **Ship the .exe** — test the GitHub Actions build on a real Windows PC; end users then get

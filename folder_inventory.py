@@ -50,7 +50,7 @@ from collections import Counter, defaultdict
 # SETTINGS - safe to edit
 # ---------------------------------------------------------------------------
 # Name shown in the console, Summary.txt, the report folder and the packaged app.
-BRAND_NAME = "TrueLinkage AI, San Francisco"
+BRAND_NAME = "CAD-Records-Inventory"
 # True = always replace folder and file names with IDs ("Folder 1.2") in the reports.
 # It is also switched on by --hide-names, or when the launcher / app file name
 # contains "Hide Names" (e.g. "FolderInventory - Hide Names.exe").
@@ -61,8 +61,9 @@ SEND_TO = ""
 
 TOOL_VERSION = "1.2.0"
 REPORT_PREFIX = f"{BRAND_NAME} Report"
-# Packaged app file name: the brand up to its first comma, spaces removed ("TrueLinkageAI").
-APP_NAME = re.sub(r"[^A-Za-z0-9]+", "", BRAND_NAME.split(",")[0]) or "FolderInventory"
+# Packaged app file name: the brand up to its first comma, keeping only letters, digits
+# and hyphens ("CAD-Records-Inventory").
+APP_NAME = re.sub(r"[^A-Za-z0-9-]+", "", BRAND_NAME.split(",")[0]).strip("-") or "FolderInventory"
 NAME_KEY_FILE = "PRIVATE - Name Key.csv"
 # Report folders/zips from earlier runs, even ones made under a different BRAND_NAME.
 _OLD_REPORT_RE = re.compile(r" Report - \d{4}-\d{2}-\d{2} \d{4}( \(\d+\))?(\.zip)?$")
@@ -87,6 +88,8 @@ TOOL_FILE_NAMES = {
     APP_NAME + " - Hide Names",
     "FolderInventory.exe", "FolderInventory", "FolderInventory - Hide Names.exe",
     "FolderInventory - Hide Names",
+    "TrueLinkageAI.exe", "TrueLinkageAI", "TrueLinkageAI - Hide Names.exe",
+    "TrueLinkageAI - Hide Names",
 }
 # Files the operating system leaves lying around; they don't count as "real content"
 # when deciding whether to show the folder picker.

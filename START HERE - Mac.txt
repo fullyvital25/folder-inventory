@@ -1,7 +1,7 @@
-TRUELINKAGE AI - FOLDER CHECK
-=============================
+CAD-RECORDS-INVENTORY - FOLDER CHECK
+====================================
 
-1. Put this program (TrueLinkageAI) in the folder you want to check,
+1. Put this program (CAD-Records-Inventory) in the folder you want to check,
    for example your projects folder.
 
 2. Double-click it.

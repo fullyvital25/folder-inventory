@@ -1,22 +1,22 @@
 ﻿File Type,What It Is,Number of Files,Total Size,Total Size (MB),% of Total Size,% of All Files,Folders Containing This Type,AEC Category,Manufacturing Category,Oldest File Date,Newest File Date
-.slddrw,SolidWorks drawing,2,5.4 MB,5.44,0.6,5.0,1,2D CAD Drawings,2D CAD Drawings,2020-04-26,2026-03-15
-.sldprt,SolidWorks part,2,17.0 MB,17.03,1.9,5.0,1,BIM and 3D Models,3D CAD Models,2025-09-21,2026-05-08
-.ipt,Inventor part,1,1.9 MB,1.94,0.2,2.5,1,BIM and 3D Models,3D CAD Models,2022-11-14,2022-11-14
-.prt,NX or Creo part,1,2.1 MB,2.06,0.2,2.5,1,BIM and 3D Models,3D CAD Models,2024-01-02,2024-01-02
-.sldasm,SolidWorks assembly,1,15.7 MB,15.75,1.8,2.5,1,BIM and 3D Models,3D CAD Models,2023-06-18,2023-06-18
-.step,STEP 3D model,1,9.6 MB,9.60,1.1,2.5,1,BIM and 3D Models,Neutral 3D Files,2026-06-07,2026-06-07
-.stl,STL mesh (3D printing),1,16.0 MB,16.03,1.8,2.5,1,BIM and 3D Models,Neutral 3D Files,2026-07-13,2026-07-13
-.x_t,Parasolid 3D model,1,1.6 MB,1.55,0.2,2.5,1,BIM and 3D Models,Neutral 3D Files,2022-06-24,2022-06-24
-.nc,NC / CNC program,2,1.7 MB,1.74,0.2,5.0,1,Other,CAM and CNC,2022-05-13,2023-07-30
-.mcam,Mastercam file,1,31.4 MB,31.45,3.5,2.5,1,Other,CAM and CNC,2021-06-23,2021-06-23
-.drl,PCB drill file,1,1.1 MB,1.10,0.1,2.5,1,Other,Electronics,2022-12-17,2022-12-17
-.gtl,Gerber PCB layer,1,1.2 MB,1.17,0.1,2.5,1,Other,Electronics,2022-06-01,2022-06-01
-.kicad_pcb,KiCad design,1,1.4 MB,1.36,0.2,2.5,1,Other,Electronics,2022-05-12,2022-05-12
-.kicad_sch,KiCad design,1,768.3 KB,0.75,0.1,2.5,1,Other,Electronics,2026-02-24,2026-02-24
-.odb,Abaqus model / results / journal,1,486.2 MB,486.24,54.7,2.5,1,Other,Simulation,2019-07-19,2019-07-19
-.wbpj,Ansys Workbench project,1,205.1 MB,205.08,23.1,2.5,1,Other,Simulation,2020-09-18,2020-09-18
-.pdf,PDF document,16,56.5 MB,56.49,6.4,40.0,4,"PDF and Scanned Drawings (10); Specs, Calcs and Reports (6)",Change Records (6); Engineering Documents (6); Scanned Drawings (3); Drawings (PDF) (1),2019-05-29,2026-04-22
-.docx,Word document,1,738.9 KB,0.72,0.1,2.5,1,"Specs, Calcs and Reports",Engineering Documents,2023-01-07,2023-01-07
-.xlsx,Excel workbook,2,2.3 MB,2.29,0.3,5.0,2,Schedules and Quantities,Spreadsheets (1); Change Records (1),2021-10-02,2026-06-11
-.png,Image,1,11.2 MB,11.16,1.3,2.5,1,"Photos, Renders and Scans",Images and Video,2020-05-10,2020-05-10
-.tif,TIFF image (often renders or scans),1,19.9 MB,19.90,2.2,2.5,1,PDF and Scanned Drawings,Scanned Drawings,2025-03-08,2025-03-08
+.slddrw,SolidWorks drawing,2,5.4 MB,5.44,0.6,5.0,1,2D CAD Drawings,2D CAD Drawings,2020-05-13,2026-04-01
+.sldprt,SolidWorks part,2,17.0 MB,17.03,1.9,5.0,1,BIM and 3D Models,3D CAD Models,2025-10-08,2026-05-25
+.ipt,Inventor part,1,1.9 MB,1.94,0.2,2.5,1,BIM and 3D Models,3D CAD Models,2022-12-01,2022-12-01
+.prt,NX or Creo part,1,2.1 MB,2.06,0.2,2.5,1,BIM and 3D Models,3D CAD Models,2024-01-19,2024-01-19
+.sldasm,SolidWorks assembly,1,15.7 MB,15.75,1.8,2.5,1,BIM and 3D Models,3D CAD Models,2023-07-05,2023-07-05
+.step,STEP 3D model,1,9.6 MB,9.60,1.1,2.5,1,BIM and 3D Models,Neutral 3D Files,2026-06-24,2026-06-24
+.stl,STL mesh (3D printing),1,16.0 MB,16.03,1.8,2.5,1,BIM and 3D Models,Neutral 3D Files,2026-07-30,2026-07-30
+.x_t,Parasolid 3D model,1,1.6 MB,1.55,0.2,2.5,1,BIM and 3D Models,Neutral 3D Files,2022-07-11,2022-07-11
+.nc,NC / CNC program,2,1.7 MB,1.74,0.2,5.0,1,Other,CAM and CNC,2022-05-30,2023-08-16
+.mcam,Mastercam file,1,31.4 MB,31.45,3.5,2.5,1,Other,CAM and CNC,2021-07-10,2021-07-10
+.drl,PCB drill file,1,1.1 MB,1.10,0.1,2.5,1,Other,Electronics,2023-01-03,2023-01-03
+.gtl,Gerber PCB layer,1,1.2 MB,1.17,0.1,2.5,1,Other,Electronics,2022-06-18,2022-06-18
+.kicad_pcb,KiCad design,1,1.4 MB,1.36,0.2,2.5,1,Other,Electronics,2022-05-29,2022-05-29
+.kicad_sch,KiCad design,1,768.3 KB,0.75,0.1,2.5,1,Other,Electronics,2026-03-13,2026-03-13
+.odb,Abaqus model / results / journal,1,486.2 MB,486.24,54.7,2.5,1,Other,Simulation,2019-08-05,2019-08-05
+.wbpj,Ansys Workbench project,1,205.1 MB,205.08,23.1,2.5,1,Other,Simulation,2020-10-05,2020-10-05
+.pdf,PDF document,16,56.5 MB,56.49,6.4,40.0,4,"PDF and Scanned Drawings (10); Specs, Calcs and Reports (6)",Change Records (6); Engineering Documents (6); Scanned Drawings (3); Drawings (PDF) (1),2019-06-15,2026-05-09
+.docx,Word document,1,738.9 KB,0.72,0.1,2.5,1,"Specs, Calcs and Reports",Engineering Documents,2023-01-24,2023-01-24
+.xlsx,Excel workbook,2,2.3 MB,2.29,0.3,5.0,2,Schedules and Quantities,Spreadsheets (1); Change Records (1),2021-10-19,2026-06-28
+.png,Image,1,11.2 MB,11.16,1.3,2.5,1,"Photos, Renders and Scans",Images and Video,2020-05-27,2020-05-27
+.tif,TIFF image (often renders or scans),1,19.9 MB,19.90,2.2,2.5,1,PDF and Scanned Drawings,Scanned Drawings,2025-03-25,2025-03-25

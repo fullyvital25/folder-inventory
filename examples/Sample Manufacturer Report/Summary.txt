@@ -1,7 +1,7 @@
-﻿TRUELINKAGE AI, SAN FRANCISCO - SUMMARY
+﻿CAD-RECORDS-INVENTORY - SUMMARY
 ========================================================================
 Scanned folder : /tmp/Sample Manufacturer
-Scanned on     : 2026-12-05 13:16
+Scanned on     : 2026-12-22 13:13
 Time taken     : 0.0 seconds
 
 Number of files (total)       : 40
@@ -9,7 +9,7 @@ Total size                    : 888.8 MB  (932,013,102 bytes)
 Total subfolders              : 14
 Number of BAK files           : 0  (earlier DWG saves)
 Different file types          : 21
-File dates (last modified)    : 2019-05-29 to 2026-07-13
+File dates (last modified)    : 2019-06-15 to 2026-07-30
 Best-fit taxonomy (auto-detected): Manufacturing (mechanical, electronics, CAM, simulation)
   (AEC-specific files: 0   manufacturing-specific files: 16)
 
@@ -104,5 +104,5 @@ NOTES
 * Sizes are actual file sizes. Windows' 'Size on disk' can be slightly larger.
 * Everything was read successfully.
 
-Report folder: /tmp/Sample Manufacturer/TrueLinkage AI, San Francisco Report - 2026-12-05 1316
-TrueLinkage AI, San Francisco v1.2.0
+Report folder: /tmp/Sample Manufacturer/CAD-Records-Inventory Report - 2026-12-22 1313
+CAD-Records-Inventory v1.2.0
